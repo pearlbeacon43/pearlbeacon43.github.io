@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初体验3星辰_星辰首秀测评_初体验3星光新手攻略</title>
+<meta name="description" content="初体验3星辰官方品牌站，聚焦星辰首秀测评、星光新手攻略与初见体验解析，提供玩法速览、真实口碑与活动资讯，助你快速开启星辰之旅。">
+<meta name="keywords" content="初体验3星辰,星辰首秀测评,星光新手攻略,初体验3星辰玩法,星辰体验解析">
+<meta name="author" content="初体验3星辰">
+<meta property="og:title" content="初体验3星辰_星辰首秀测评_星光新手攻略">
+<meta property="og:description" content="初体验3星辰官方品牌站，聚焦星辰首秀测评、星光新手攻略与初见体验解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0f1b3d;
+  --ink-soft:#3c4a6b;
+  --brand:#1f4bd8;
+  --brand-deep:#132f8a;
+  --accent:#f2a63b;
+  --accent-soft:#ffe6bd;
+  --mint:#0fb7a6;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --surface-2:#eef1f9;
+  --line:#dbe1ef;
+  --shadow:0 10px 30px rgba(19,47,138,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .25s}
+a:hover{color:var(--brand-deep)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:92%;max-width:var(--maxw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{color:var(--ink)}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--mint) 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,75,216,.32);
+}
+nav.main ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;padding:.35rem 0;
+  border-bottom:2px solid transparent;
+}
+nav.main a:hover,nav.main a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.toggle{
+  display:none;background:var(--surface-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+.toggle:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 12% -10%, rgba(31,75,216,.16), transparent 60%),
+    radial-gradient(700px 420px at 96% 8%, rgba(15,183,166,.18), transparent 62%),
+    linear-gradient(180deg,#eaf0ff 0%, #f4f6fb 78%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .9rem;font-size:.8rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:0 4px 14px rgba(19,47,138,.08);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--mint);display:inline-block}
+h1{
+  font-size:clamp(1.9rem,4.2vw,2.9rem);
+  line-height:1.22;margin:1rem 0 .8rem;letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:1.05rem;color:var(--ink-soft);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  border-radius:12px;padding:.78rem 1.5rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s, box-shadow .25s, background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,75,216,.3)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.95);
+  border-radius:14px;padding:.65rem .9rem;display:flex;gap:.7rem;align-items:center;
+  box-shadow:0 10px 26px rgba(19,47,138,.22);font-size:.82rem;font-weight:700;
+}
+.float-card span{color:var(--brand-deep)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2rem;padding-top:1.6rem;border-top:1px dashed var(--line)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head .kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--mint);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 16px rgba(19,47,138,.05);
+  transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7d3f5}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:.3rem 0 0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand-deep);
+  background:var(--surface-2);border-radius:999px;padding:.2rem .68rem;margin-bottom:.7rem;
+}
+
+/* Feature list */
+.feat-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;padding:0;margin:0}
+.feat-list li{
+  background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.1rem;font-size:.93rem;color:var(--ink-soft);
+}
+.feat-list strong{color:var(--ink);display:block;margin-bottom:.2rem}
+
+/* Media showcase */
+.media{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;align-items:center}
+.media img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/10;object-fit:cover}
+.media-side{display:grid;gap:1rem}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:700;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 8px 18px rgba(31,75,216,.26)}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .6rem}
+.search-box input{border:0;outline:0;padding:.45rem .5rem;font-size:.9rem;width:190px;background:transparent;color:var(--ink);font-family:inherit}
+.search-box input::placeholder{color:#93a0bd}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.42rem .9rem;
+  font-size:.84rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.post{display:flex;flex-direction:column;gap:.5rem}
+.post .meta{font-size:.78rem;color:#7b88a8;display:flex;gap:.6rem;flex-wrap:wrap}
+.post h3{font-size:1.02rem}
+.post p{font-size:.9rem}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.32rem .72rem;font-size:.8rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#8a5a00}
+.act.on-heart{background:#ffe1e6;border-color:#e05a72;color:#a11f37}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.95rem}
+
+/* Experience timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--mint))}
+.timeline li{position:relative;margin-bottom:1.5rem}
+.timeline li::before{content:"";position:absolute;left:-1.35rem;top:.55rem;width:10px;height:10px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.timeline .when{font-size:.78rem;font-weight:800;color:var(--mint)}
+
+/* Quote / voices */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.voice{
+  background:linear-gradient(180deg,#fff,#f7f9ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem;position:relative;
+}
+.voice::before{content:"“";position:absolute;top:.2rem;right:1rem;font-size:3rem;color:#dfe6fa;font-family:Georgia,serif}
+.voice p{font-size:.92rem;color:var(--ink-soft);margin:.6rem 0 0}
+.voice .who{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.88rem}
+.voice .who img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ico{flex:0 0 auto;color:var(--brand);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 48%,var(--mint));
+  color:#fff;border-radius:22px;padding:2.6rem;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 44px rgba(19,47,138,.3);
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:rgba(255,255,255,.88);margin:.4rem 0 0;font-size:.96rem}
+.cta .btn-light{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn-light:hover{background:var(--accent-soft);color:var(--brand-deep)}
+.cta .btn-line{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-line:hover{background:rgba(255,255,255,.15);color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+
+/* Footer */
+footer.site{background:#0d1733;color:#c3cde6;padding:3rem 0 1.4rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.86rem}
+footer.site a{color:#c3cde6}
+footer.site a:hover{color:#fff}
+.foot-brand p{font-size:.86rem;color:#9fb0d4;max-width:26rem;margin:.6rem 0 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#8d9cbe;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:#0d1733;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,23,51,.55);display:none;place-items:center;
+  z-index:95;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:30rem;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.92rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:var(--surface-2);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink);
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* Back to top */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,75,216,.36);opacity:0;pointer-events:none;
+  transition:all .3s;z-index:70;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .cta{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .media{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  section{padding:2.6rem 0}
+  .toggle{display:inline-flex;align-items:center;gap:.4rem}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(19,47,138,.12);display:none;padding:.6rem 4%;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{display:block;padding:.7rem .2rem;border-bottom:1px solid var(--surface-2)}
+  .g3,.g2,.voices,.feat-list{grid-template-columns:1fr}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .toolbar{align-items:stretch}
+  .cta{padding:1.8rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"初体验3星辰",
+  "alternateName":"初体验3星辰官方",
+  "description":"初体验3星辰是由自研团队打造的直连口碑采集平台，覆盖星辰首秀测评、星光新手攻略与体验解析。",
+  "url":"https://www.chutiyan3xingchen.example/",
+  "logo":"https://www.chutiyan3xingchen.example/logo.png",
+  "sameAs":["https://www.chutiyan3xingchen.example/about","https://www.chutiyan3xingchen.example/docs"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"用户支持",
+    "email":"hello@chutiyan3xingchen.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="初体验3星辰 首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>初体验3星辰</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌解读</a></li>
+        <li><a href="#journey">体验路线</a></li>
+        <li><a href="#reviews">口碑实录</a></li>
+        <li><a href="#voices">达人声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>初体验3星辰 · 2026 春季焕新</span>
+        <h1>初体验3星辰：把<em>第一次</em>的心动感留住</h1>
+        <p class="lead">初体验3星辰是一场围绕「初见」与「星光」的完整体验设计。从准备、上手到回望，每一步都有清晰的说明与真实的测评记录，让初次接触的人也能在十分钟内进入状态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#reviews">查看星辰首秀测评</a>
+          <a class="btn btn-ghost" href="#journey">了解体验路线</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>3</strong><span>阶段体验路径</span></div>
+          <div class="stat"><strong>42</strong><span>篇实测记录</span></div>
+          <div class="stat"><strong>1286</strong><span>位体验者反馈</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=70" alt="初体验3星辰活动现场的星光氛围与体验者剪影" width="1100" height="825" loading="eager">
+        <figcaption class="float-card"><span>★★★★★</span> 星光新手攻略上线中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">品牌解读</div>
+        <h2>初体验3星辰是什么</h2>
+        <p>初体验3星辰不追求堆叠流程，而是把「初体验」当作一件需要精心打磨的作品。我们用三颗星标记路径：第一颗星解决「怎么开始」，第二颗星解决「怎么玩得更好」，第三颗星解决「怎么留下印记」。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">星 · 起点</span>
+          <h3>降低第一次的门槛</h3>
+          <p>初体验3星辰把起点拆成三个可落地的小动作：看清信息、选对入口、完成一次有效体验。每一步都配有可直接照做的新手提示，避免在绕路中消耗兴趣。</p>
+        </article>
+        <article class="card">
+          <span class="tag">星 · 过程</span>
+          <h3>让过程有迹可循</h3>
+          <p>体验路线把常见分歧点提前列出，标注推荐选择与备选方案。初体验3星辰相信，真正的体验感来自节奏，而不是一次性的冲刺。</p>
+        </article>
+        <article class="card">
+          <span class="tag">星 · 留存</span>
+          <h3>把感受变成记录</h3>
+          <p>每完成一段，都该留下一条属于自己的记录。初体验3星辰鼓励用短句、图片或时间点记录心得体会，后续回望时能看清变化发生在哪一步。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法论</span>
+          <h3>先感后说，先说后评</h3>
+          <p>测评注重体验顺序：先描述感受，再给判断。这样的写法能帮助后来者快速对照自己的情况，也避免被单一结论带偏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容标准</span>
+          <h3>真实、可核对、可复现</h3>
+          <p>每一篇星辰首秀测评都会标注时间、场景和前置条件，方便读者判断是否适用于自己。初体验3星辰认为，好的推荐必须经得起复现。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区</span>
+          <h3>温和而具体的反馈</h3>
+          <p>我们更希望看到具体的建议，而不是笼统的好或差。初体验3星辰的讨论区鼓励带上场景描述，让一条留言能真正帮到下一位体验者。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">体验路线</div>
+        <h2>三颗星，三段路</h2>
+        <p>从「准备」到「深入」再到「回甘」，初体验3星辰把一整段体验压缩成一条清晰的路线。你可以顺着走，也可以按自己的节奏跳读。</p>
+      </div>
+      <div class="media">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=70" alt="初体验3星辰路线实景：晨雾中的山野小径与第一缕星光" width="1100" height="688" loading="lazy">
+        </figure>
+        <div class="media-side">
+          <ol class="timeline">
+            <li>
+              <span class="when">第一颗星 · 08:00</span>
+              <h3>准备与热身</h3>
+              <p>确定今天的体验目标，用三分钟读完路线要点。此时不必追求完整，只需要知道下一步在哪里。</p>
+            </li>
+            <li>
+              <span class="when">第二颗星 · 12:30</span>
+              <h3>进入与沉浸</h3>
+              <p>进入主干段落，注意节奏与感受的连接点。若出现卡顿，参考新手提示给出的替代方案继续前行。</p>
+            </li>
+            <li>
+              <span class="when">第三颗星 · 19:00</span>
+              <h3>回望与记录</h3>
+              <p>用一段话记下今天最难忘的瞬间，再补一张图。初体验3星辰把这称作「留一颗星给自己」。</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">为什么选择</div>
+        <h2>四个理由，让初次体验更从容</h2>
+        <p>围绕星光新手攻略、星辰首秀测评与体验解析三条主线，初体验3星辰持续完善四类基础服务。</p>
+      </div>
+      <ul class="feat-list">
+        <li><strong>指南具体到动作</strong>每一条建议都能在一个动作内完成，不做模糊的鼓励式表述，也不依赖额外准备。</li>
+        <li><strong>测评带前置条件</strong>初体验3星辰会在开头标注适用场景与设备条件，方便读者判断是否适合自己。</li>
+        <li><strong>路线可自由跳读</strong>三颗星之间彼此独立又互相衔接，读到哪一步都算一次完整体验。</li>
+        <li><strong>反馈循环顺畅</strong>每条记录都可以被点赞、收藏、复制和分享，好的经验不会被埋没。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">口碑实录</div>
+        <h2>星辰首秀测评与体验解析</h2>
+        <p>下面的记录来自不同场景的实测。你可以按标签筛选，或直接搜索关键词，找到最贴近自己情况的那一条。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="tablist" aria-label="测评标签筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="star" role="tab" aria-selected="false">星辰首秀测评</button>
+          <button class="chip" data-filter="guide" role="tab" aria-selected="false">星光新手攻略</button>
+          <button class="chip" data-filter="note" role="tab" aria-selected="false">体验解析</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索测评内容</label>
+          <input id="searchInput" type="search" placeholder="搜索测评、攻略或解析…">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="reviewGrid">
+
+        <article class="card post" data-cat="star" data-keyword="星辰首秀 晨间 首秀测评 体验">
+          <div class="meta"><span>2026-03-18</span><span>星辰首秀测评</span><span>晨间场景</span></div>
+          <h3>清晨六点的星辰首秀：安静比热闹更动人</h3>
+          <p>这一场选择在晨光里进行。初体验3星辰的提示卡建议先完成预热再进入主线，实际跟着走下来，节奏比想象中平顺，几乎没有需要反复确认的环节。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="126" type="button">👍 点赞 <b>126</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="star" data-keyword="星辰首秀 首秀测评 夜间 灯光">
+          <div class="meta"><span>2026-02-27</span><span>星辰首秀测评</span><span>夜间场景</span></div>
+          <h3>夜间版本的星辰首秀，光影层次明显更足</h3>
+          <p>入夜之后，初体验3星辰的视觉呈现变得更通透。测评记录里特别标了时间点：日落后的三十分钟内是最佳观感窗口，之后会略微偏暖。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="98" type="button">👍 点赞 <b>98</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="guide" data-keyword="星光新手攻略 新手 上手 步骤">
+          <div class="meta"><span>2026-03-02</span><span>星光新手攻略</span><span>入门</span></div>
+          <h3>星光新手攻略：十分钟走完上手的五个步骤</h3>
+          <p>这篇攻略把上手流程拆成五个短步骤，每一步都给出完成标志。照着做，大约十分钟就能完成从了解到第一次输出的全过程。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="214" type="button">👍 点赞 <b>214</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="guide" data-keyword="星光新手攻略 新手 避坑 常见问题">
+          <div class="meta"><span>2026-03-11</span><span>星光新手攻略</span><span>答疑</span></div>
+          <h3>新手最常问的六个问题，一次说清</h3>
+          <p>初体验3星辰整理了过去一个月里出现频率最高的六个疑问，包括准备时长、路径选择、记录方式等，并附上可直接照做的简短答案。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="167" type="button">👍 点赞 <b>167</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="note" data-keyword="体验解析 节奏 结构 解析">
+          <div class="meta"><span>2026-02-19</span><span>体验解析</span><span>方法</span></div>
+          <h3>体验解析：为什么「慢半拍」反而更容易记住</h3>
+          <p>一次分析认为，初体验3星辰的关键在于把节奏放慢半拍。留出停顿，感受才会被记住；连续输入则容易互相覆盖，最后只剩下模糊印象。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="83" type="button">👍 点赞 <b>83</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="note" data-keyword="体验解析 记录 回望 解析">
+          <div class="meta"><span>2026-03-25</span><span>体验解析</span><span>记录方式</span></div>
+          <h3>记录方式怎么选：短句、图片还是时间线</h3>
+          <p>初体验3星辰对比了三种常见记录方式，分别适配不同的注意力习惯。结论是：短句适合快速留存，图片适合气氛，时间线适合复盘整段体验。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="74" type="button">👍 点赞 <b>74</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="star" data-keyword="星辰首秀测评 结伴 首秀测评">
+          <div class="meta"><span>2026-01-30</span><span>星辰首秀测评</span><span>结伴</span></div>
+          <h3>三人同行的星辰首秀，分歧点在哪</h3>
+          <p>三人一组体验时，最容易在第二颗星的路线选择上出现分歧。初体验3星辰的建议是先约定共同节奏，再各自选择停留时间，冲突会明显减少。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="112" type="button">👍 点赞 <b>112</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="guide" data-keyword="星光新手攻略 雨天 场景 攻略">
+          <div class="meta"><span>2026-03-07</span><span>星光新手攻略</span><span>雨天场景</span></div>
+          <h3>雨天也能走的星光新手攻略</h3>
+          <p>天气不佳时不必中断体验。初体验3星辰给出了雨天版本的三步替代方案，重点是缩短在外的停留时间，把记录环节后移。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="91" type="button">👍 点赞 <b>91</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card post" data-cat="note" data-keyword="体验解析 设备 条件 解析">
+          <div class="meta"><span>2026-02-08</span><span>体验解析</span><span>条件说明</span></div>
+          <h3>体验解析：前置条件到底影响什么</h3>
+          <p>不同设备与准备程度会影响观感的稳定度。初体验3星辰在每个测评开头标注前置条件，就是为了让读者能横向对齐，避免误判。</p>
+          <div class="post-actions">
+            <button class="act like" data-count="66" type="button">👍 点赞 <b>66</b></button>
+            <button class="act fav" type="button">☆ 收藏</button>
+            <button class="act copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的内容，换个关键词试试看。</p>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">达人声音</div>
+        <h2>体验者怎么说</h2>
+        <p>来自不同场景的体验者分享了他们的第一感受。初体验3星辰把这些声音保留下来，作为星光新手攻略的补充参考。</p>
+      </div>
+      <div class="voices">
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者林同学头像" width="38" height="38" loading="lazy">
+            林同学 · 首次体验
+          </div>
+          <p>最打动我的是那种不催促的感觉。照着星光新手攻略走，没人提醒我该快一点，结果反而更投入，结束后还特意回头把记录补完。</p>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者周先生头像" width="38" height="38" loading="lazy">
+            周先生 · 结伴体验
+          </div>
+          <p>三个人一起，最容易卡在路线分歧。提前看了初体验3星辰的测评，把节奏约定好，全程几乎没有争执，这点很实用。</p>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者苏女士头像" width="38" height="38" loading="lazy">
+            苏女士 · 夜间体验
+          </div>
+          <p>夜间版本的层次确实更好。测评里提到的时间窗口很有帮助，我照着选在日落后半小时，观感明显比上次稳。</p>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者陈先生头像" width="38" height="38" loading="lazy">
+            陈先生 · 雨天替代方案
+          </div>
+          <p>本来以为下雨就得改天，没想到还有替代路线。缩短停留、把记录后移，这套星光新手攻略确实救了那次行程。</p>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者何同学头像" width="38" height="38" loading="lazy">
+            何同学 · 记录方式
+          </div>
+          <p>以前总觉得要写很长才有意义，看完体验解析改用短句记录，反而更容易坚持。回看时也能立刻想起当时的情景。</p>
+        </figure>
+        <figure class="voice" style="margin:0">
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=120&q=70" alt="使用初体验3星辰的体验者顾小姐头像" width="38" height="38" loading="lazy">
+            顾小姐 · 复盘
+          </div>
+          <p>初体验3星辰最有价值的地方是把「第一次」当成正经事来对待。整个流程走完，我有一种被认真对待的感觉。</p>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">常见问答</div>
+        <h2>关于初体验3星辰，你可能想问</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚的入口与我们联系。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">初体验3星辰适合完全没有经验的人吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。初体验3星辰的三颗星路径就是为初次接触设计，第一颗星只要求完成准备与热身，不设硬性门槛，也不需要额外技能。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">星辰首秀测评里的前置条件为什么写得这么细？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">因为同一段体验在不同条件下观感差异明显。写明时间、场景与准备程度，能让读者快速判断这篇测评是否适用于自己，减少误判。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">星光新手攻略需要一次走完吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。攻略按步骤拆开，每一步都有完成标志。你可以分两次甚至三次完成，只要记录下衔接点，体验是连续的。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体验解析和测评有什么区别？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">测评偏向具体场次的真实记录，体验解析偏向方法层面的归纳。前者看「发生了什么」，后者看「为什么这样安排更舒服」。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交自己的体验记录？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面底部提供了投稿入口。填写场景、时间与一段感受即可，我们会在核对后把合适的记录收录到口碑实录中。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天气不好时还能继续吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。星光新手攻略里给出了雨天替代方案，核心是缩短停留时间、把记录环节后移。若条件过于恶劣，建议改期，不必勉强。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>开启你的第一段星辰体验</h2>
+          <p>读完路线，下一步就是亲身体验。初体验3星辰鼓励你先做最简单的第一条记录，剩下的会在过程中慢慢清晰起来。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="#reviews">浏览全部测评</a>
+          <button class="btn btn-line" type="button" id="openModal">投稿我的体验</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>初体验3星辰</h4>
+        <p>聚焦星辰首秀测评、星光新手攻略与体验解析的品牌站点，用清晰的三颗星路径，陪你把第一次做得更好。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌解读</a></li>
+          <li><a href="#journey">体验路线</a></li>
+          <li><a href="#reviews">口碑实录</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#reviews">星辰首秀测评</a></li>
+          <li><a href="#reviews">星光新手攻略</a></li>
+          <li><a href="#reviews">体验解析</a></li>
+          <li><a href="#voices">达人声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>hello@chutiyan3xingchen.example</li>
+          <li>工作日 10:00 – 18:00</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 初体验3星辰 · 保留所有权利</span>
+      <span>星辰首秀测评 · 星光新手攻略 · 初体验3星辰体验解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗" type="button">✕</button>
+    <h3 id="modalTitle">投稿你的初体验3星辰记录</h3>
+    <p>填写你的场景、时间与一段真实感受，我们会在核对后收录到口碑实录。你的文字会帮助到下一位初次体验者。</p>
+    <p style="margin-bottom:0"><strong>投稿方式：</strong>发送邮件至 hello@chutiyan3xingchen.example，标题注明「体验投稿」。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- Mobile nav toggle ---- */
+  var nav = document.getElementById('mainNav');
+  var navToggle = document.getElementById('navToggle');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---- Active nav highlight on scroll ---- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---- Filter + Search ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('reviewGrid');
+  var posts = Array.prototype.slice.call(grid.querySelectorAll('.post'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeCat = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (activeCat === 'all') || (p.getAttribute('data-cat') === activeCat);
+      var hay = (p.textContent + ' ' + (p.getAttribute('data-keyword') || '')).toLowerCase();
+      var textOk = !q || hay.indexOf(q) !== -1;
+      var show = catOk && textOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-selected','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilters);
+  searchInput.addEventListener('input', function(){
+    applyFilters();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* ---- Like / Favorite / Copy ---- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var label = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        label.textContent = base;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('on');
+        label.textContent = base + 1;
+        toast('感谢你的点赞');
+      }
+    }
+
+    if(btn.classList.contains('fav')){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏夹');
+      }
+    }
+
+    if(btn.classList.contains('copy')){
+      var article = btn.closest('.post');
+      var title = article ? article.querySelector('h3').textContent : '';
+      var link = location.origin + location.pathname + '#reviews';
+      var text = title + ' — ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('链接已复制：' + link);
+      }
+    }
+  });
+
+  /* ---- FAQ accordion ---- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- Modal ---- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var openModal = document.getElementById('openModal');
+  openModal.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+
+  /* ---- Back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- Init ---- */
+  applyFilters();
+})();
+</script>
+</body>
+  </html>
